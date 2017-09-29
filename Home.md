@@ -2,8 +2,8 @@
 
 Target October 8th : 
 
-[package apk](https://github.com/FabriceSh44/DashSurvey/wiki/Page2)
+[Package apk](https://github.com/FabriceSh44/DashSurvey/wiki/Page2)
 
-setup firebase
+[Setup firebase](https://github.com/FabriceSh44/DashSurvey/wiki/SetupFirebase)
 
-send notification from user 1 to user 2
+[Send notification from user 1 to user 2](https://github.com/FabriceSh44/DashSurvey/wiki/SendNotif)
