@@ -2,7 +2,7 @@
 
 Target October 8th : 
 
-package apk
+[package apk](https://github.com/FabriceSh44/DashSurvey/wiki/Page2)
 
 setup firebase
 
