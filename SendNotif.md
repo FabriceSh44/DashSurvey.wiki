@@ -1,1 +1,2 @@
-send notification
+<http://www.vogella.com/tutorials/AndroidNotifications/article.html>
+<https://developer.android.com/guide/topics/ui/notifiers/notifications.html>
