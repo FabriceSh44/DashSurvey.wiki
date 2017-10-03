@@ -1,0 +1,1 @@
+<https://stackoverflow.com/questions/36550991/repeating-alarm-for-specific-days-of-week-android>
